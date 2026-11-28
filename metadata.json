@@ -1,0 +1,6 @@
+{
+  "name": "ColdSpace BD",
+  "description": "Shared cold-storage booking, smart temperature monitoring, and connected perishable logistics platform for Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
